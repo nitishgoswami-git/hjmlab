@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-canvas: #0E0F11;
+  --color-surface: #17191C;
+  --color-cs: #A3B18A;
+  --color-domain: #9CA3AF;
+  --color-ink: #E2E4E9;
+  --color-muted: #6B7280;
+}
+
+@keyframes drawLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-draw {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+  animation: drawLine 5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
